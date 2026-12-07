@@ -5,315 +5,139 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Richard Huang 黃子岳 · Linguistics, NTNU</title>
 <meta name="description" content="Richard Huang (黃子岳), PhD student in linguistics at National Taiwan Normal University. Sociolinguistics, linguistic anthropology, corpus-assisted discourse analysis.">
-<meta property="og:title" content="Richard Huang 黃子岳">
-<meta property="og:description" content="PhD student in linguistics at NTNU · sociolinguistics, linguistic anthropology, corpus-assisted discourse analysis">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+TC:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --jade-dark:#2E7D6B;
-    --jade-mid:#4AAF92;
-    --jade-light:#C8EBE3;
-    --jade-pale:#EAF7F4;
-    --ink:#1C3530;
-    --ink-soft:#3D6359;
-    --paper:#FCFEFD;
-    --serif:"Newsreader", "Noto Serif TC", Georgia, serif;
-    --sans:"Inter", system-ui, -apple-system, "PingFang TC", sans-serif;
+    --ink:#1A1A1A;
+    --accent:#2E7D6B;
+    --rule:#D9EDE7;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth;scroll-padding-top:72px}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:var(--jade-dark);text-decoration-color:var(--jade-light);text-underline-offset:3px;text-decoration-thickness:2px}
-  a:hover{text-decoration-color:var(--jade-mid)}
+  html{background:#fff}
+  body{margin:0;background:#fff;color:var(--ink);font-family:"EB Garamond","Noto Serif TC",Georgia,"Times New Roman",serif;font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  main{max-width:720px;margin:0 auto;padding:72px 28px 80px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--rule)}
+  a:hover{border-bottom-color:var(--accent)}
 
-  /* nav */
-  nav{position:sticky;top:0;z-index:10;background:rgba(252,254,253,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--jade-light)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  nav .brand{font-family:var(--sans);font-weight:600;font-size:15px;color:var(--jade-dark);text-decoration:none;letter-spacing:.01em}
-  nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
-  nav ul a{font-family:var(--sans);font-size:14px;font-weight:500;color:var(--ink-soft);text-decoration:none}
-  nav ul a:hover{color:var(--jade-dark)}
+  header{margin-bottom:44px}
+  h1{font-size:40px;font-weight:500;line-height:1.15;margin:0;letter-spacing:-.005em}
+  h1 .zh{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:400;margin-left:12px;letter-spacing:.08em}
+  .role{margin:10px 0 0;font-size:19px}
+  .contact{margin:14px 0 0;font-size:17px}
+  .contact a{margin-right:18px}
 
-  .wrap{max-width:880px;margin:0 auto;padding:0 28px}
+  h2{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:48px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
 
-  /* hero */
-  header.hero{padding:72px 0 56px;background:linear-gradient(180deg,var(--jade-pale) 0%,var(--paper) 100%)}
-  .hero-grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
-  .hero h1{font-size:56px;line-height:1.05;font-weight:500;margin:0 0 6px;letter-spacing:-.015em;color:var(--ink)}
-  .hero .zh{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:500;color:var(--jade-dark);letter-spacing:.12em}
-  .hero .role{font-family:var(--sans);font-size:15.5px;color:var(--ink-soft);margin-top:18px;line-height:1.55}
-  .hero .role strong{color:var(--ink);font-weight:600}
-  .seal{width:116px;height:116px;border-radius:14px;background:var(--jade-dark);color:#fff;display:grid;place-items:center;font-family:"Noto Serif TC",serif;font-size:30px;line-height:1.15;text-align:center;letter-spacing:.06em;box-shadow:0 10px 30px -12px rgba(46,125,107,.55)}
-  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-  .btn{font-family:var(--sans);font-size:14px;font-weight:500;padding:9px 16px;border-radius:999px;text-decoration:none;border:1.5px solid var(--jade-dark);color:var(--jade-dark);background:#fff;transition:background .15s,color .15s}
-  .btn:hover{background:var(--jade-dark);color:#fff}
-  .btn.solid{background:var(--jade-dark);color:#fff}
-  .btn.solid:hover{background:var(--ink)}
+  p{margin:0 0 12px}
+  ul.plain{list-style:none;margin:0;padding:0}
+  ul.plain li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:7px 0}
+  .date{font-size:16px;padding-top:2px;font-variant-numeric:oldstyle-nums}
+  .t{font-style:italic}
+  .where{display:block;font-size:17px}
+  .tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-left:6px}
 
-  /* sections */
-  section{padding:52px 0 8px}
-  h2{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--jade-dark);margin:0 0 22px;display:flex;align-items:center;gap:14px}
-  h2::after{content:"";flex:1;height:2px;background:var(--jade-light)}
-  .lede{font-size:21px;line-height:1.6;margin:0 0 18px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-  .tag{font-family:var(--sans);font-size:13px;font-weight:500;padding:5px 12px;border-radius:6px;background:var(--jade-pale);color:var(--jade-dark);border:1px solid var(--jade-light)}
+  .course{padding:9px 0}
+  .course .name{font-size:20px}
+  .course .name .zh{font-family:"Noto Serif TC",serif;font-size:16px;margin-left:8px}
+  .course .meta{font-size:17px}
 
-  /* project cards */
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  .card{background:#fff;border:1.5px solid var(--jade-light);border-radius:14px;padding:22px 24px;position:relative}
-  .card .kicker{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--jade-mid);margin-bottom:6px}
-  .card h3{font-size:21px;line-height:1.3;font-weight:600;margin:0 0 10px}
-  .card p{margin:0;font-size:17px;color:var(--ink-soft)}
-  .card.feature{grid-column:1/-1;background:var(--jade-pale);border-color:var(--jade-light)}
-  .card.feature h3{font-size:24px}
-  .stat-row{display:flex;gap:26px;flex-wrap:wrap;margin-top:16px}
-  .stat b{display:block;font-family:var(--sans);font-size:26px;font-weight:600;color:var(--jade-dark);line-height:1.1}
-  .stat span{font-family:var(--sans);font-size:13px;color:var(--ink-soft)}
+  footer{max-width:720px;margin:0 auto;padding:0 28px 56px;font-size:15px}
 
-  /* timeline entries */
-  .entry{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:16px 0;border-top:1px solid var(--jade-pale)}
-  .entry:first-of-type{border-top:none}
-  .when{font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--jade-dark);padding-top:4px}
-  .badge{display:inline-block;font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:4px;background:var(--jade-mid);color:#fff;margin-left:8px;vertical-align:2px}
-  .entry .title{font-size:19px;font-weight:500;font-style:italic;margin:0 0 4px;line-height:1.4}
-  .entry .title.upright{font-style:normal;font-weight:600}
-  .entry .meta{font-family:var(--sans);font-size:14.5px;color:var(--ink-soft);margin:0;line-height:1.55}
-  .entry ul{margin:8px 0 0;padding-left:18px;font-size:17px;color:var(--ink-soft)}
-  .entry li{margin:3px 0}
-  .entry li::marker{color:var(--jade-mid)}
-
-  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  .panel{background:var(--jade-pale);border-radius:14px;padding:22px 24px}
-  .panel h3{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--jade-dark);margin:0 0 10px}
-  .panel p,.panel li{font-size:17px;margin:0}
-  .panel ul{margin:0;padding-left:18px}
-  .panel li{margin:4px 0}
-  .panel li::marker{color:var(--jade-mid)}
-
-  footer{margin-top:64px;padding:36px 0 44px;background:var(--jade-pale);border-top:1px solid var(--jade-light)}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--sans);font-size:14px;color:var(--ink-soft)}
-
-  @media (max-width:720px){
-    body{font-size:18px}
-    nav ul{display:none}
-    header.hero{padding:48px 0 40px}
-    .hero-grid{grid-template-columns:1fr}
-    .seal{display:none}
-    .hero h1{font-size:42px}
-    .cards,.two-col{grid-template-columns:1fr}
-    .entry{grid-template-columns:1fr;gap:4px}
-    .when{padding-top:0}
+  @media (max-width:600px){
+    main{padding:48px 22px 64px}
+    h1{font-size:34px}
+    h1 .zh{display:block;margin:6px 0 0}
+    ul.plain li{grid-template-columns:1fr;gap:0}
   }
 </style>
 </head>
 <body>
+<main>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top">Richard Huang</a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#presentations">Presentations</a></li>
-      <li><a href="#teaching">Teaching</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
+  <header>
+    <h1>Richard Huang<span class="zh">黃子岳</span></h1>
+    <p class="role">PhD student in Linguistics, National Taiwan Normal University<br>
+    Adjunct Instructor, National Taiwan University &amp; National Taiwan University of Science and Technology</p>
+    <p class="contact">
+      <a href="mailto:richard.ziyue.h@gmail.com">richard.ziyue.h@gmail.com</a>
+      <a href="cv.pdf">CV (PDF)</a>
+      <a href="#courses">Course slides</a>
+    </p>
+  </header>
 
-<header class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <h1>Richard Huang</h1>
-        <div class="zh">黃子岳</div>
-        <div class="role">
-          <strong>PhD student in Linguistics</strong>, National Taiwan Normal University<br>
-          Adjunct Instructor, National Taiwan University &amp; NTUST
-        </div>
-        <div class="links">
-          <a class="btn solid" href="mailto:richard.ziyue.h@gmail.com">Email</a>
-          <a class="btn" href="cv.pdf">CV (PDF)</a>
-          <a class="btn" href="https://github.com/richard7425">GitHub</a>
-        </div>
-      </div>
-      <div class="seal" aria-hidden="true">子岳</div>
-    </div>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <section id="about">
+  <section>
     <h2>About</h2>
-    <p class="lede">I work in sociolinguistics and linguistic anthropology. My research examines evaluation, enregisterment, and identity in Taiwan's digital publics, using corpus-assisted discourse analysis of YouTube comments and online forums.</p>
-    <p>My dissertation studies how Taiwanese viewers grant and withdraw national recognition when they talk about foreign content creators. I am advised by Dr. Hsi-Yao Su at NTNU, and my doctoral work is supported by an NSTC Graduate Research Fellowship.</p>
-    <div class="tags">
-      <span class="tag">Language ideology</span>
-      <span class="tag">Enregisterment</span>
-      <span class="tag">Raciolinguistics</span>
-      <span class="tag">Corpus-assisted discourse analysis</span>
-      <span class="tag">World Englishes</span>
-      <span class="tag">Language &amp; gender</span>
-      <span class="tag">Multilingualism</span>
+    <p>I work in sociolinguistics and linguistic anthropology. My research examines evaluation, enregisterment, and identity in Taiwan's digital publics, using corpus-assisted discourse analysis of YouTube comments and online forums.</p>
+    <p>My dissertation studies how Taiwanese viewers grant and withdraw national recognition when they talk about foreign content creators. I am advised by Dr. Hsi-Yao Su, and my doctoral work is supported by an NSTC Graduate Research Fellowship.</p>
+    <p><i>Interests:</i> language ideology, enregisterment, raciolinguistics, corpus-assisted discourse analysis, World Englishes, language and gender, multilingualism.</p>
+  </section>
+
+  <section id="courses">
+    <h2>Current Courses · Fall 2026</h2>
+    <div class="course">
+      <div class="name">Leisure English<span class="zh">休閒英文</span></div>
+      <div class="meta">National Taiwan University of Science and Technology · <a href="https://drive.google.com/drive/folders/1WDPZ3JgZNC4mwwFaaUj1pC38JejgZsmi" target="_blank" rel="noopener">Slides (Google Drive)</a></div>
+    </div>
+    <div class="course">
+      <div class="name">World Englishes and Cultures<span class="zh">世界英語與文化</span></div>
+      <div class="meta">National Taiwan University of Science and Technology · <a href="https://drive.google.com/drive/folders/1Bvb12eY9OwaBixSQQw83UBg1wkSx0hZp" target="_blank" rel="noopener">Slides (Google Drive)</a></div>
+    </div>
+    <div class="course">
+      <div class="name">Intercultural Communication<span class="zh">跨文化溝通</span></div>
+      <div class="meta">National Taiwan University of Science and Technology · <a href="https://drive.google.com/drive/folders/1sdGMwB8ITu6_lOW8OgiKWRHH4xruQa0R" target="_blank" rel="noopener">Slides (Google Drive)</a></div>
+    </div>
+    <div class="course">
+      <div class="name">Freshman English: EMI Preparatory Program<span class="zh">全英培力</span></div>
+      <div class="meta">National Taiwan University, Center for Bilingual Education</div>
     </div>
   </section>
 
-  <section id="research">
+  <section>
     <h2>Research in Progress</h2>
-    <div class="cards">
-      <article class="card feature">
-        <div class="kicker">Dissertation · 2026–present</div>
-        <h3>“Thank you for loving Taiwan”: The form, conditions and reflexivity of recognition talk in Taiwan's digital publics</h3>
-        <p>A corpus of viewer comments on Taiwan-related videos by a foreign creator, with three further channels and a forum corpus in preparation. Methods combine corpus-assisted discourse analysis, mixed-effects regression, and close reading of sampled threads.</p>
-        <div class="stat-row">
-          <div class="stat"><b>~300,000</b><span>viewer comments</span></div>
-          <div class="stat"><b>~5 million</b><span>words</span></div>
-          <div class="stat"><b>179</b><span>videos</span></div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="kicker">2026–present</div>
-        <h3>Personae and sensory evaluation in Taiwanese coffee discourse</h3>
-        <p>A corpus of Taiwanese specialty-coffee YouTube channels, covering speech transcripts and viewer comments. Presented at SICOL 2026.</p>
-      </article>
-      <article class="card">
-        <div class="kicker">IPrA 2027</div>
-        <h3><i>zhèng</i> 正 ‘hot’ and the enregisterment of evaluation</h3>
-        <p>How an evaluative term circulates in reactions on a Taiwanese bulletin board. Accepted for the 20th International Pragmatics Conference.</p>
-      </article>
-    </div>
+    <ul class="plain">
+      <li><span class="date">2026–</span><span><span class="t">“Thank you for loving Taiwan”: The form, conditions and reflexivity of recognition talk in Taiwan's digital publics</span> (dissertation)<span class="where">A corpus of about 300,000 viewer comments (about 5 million words) on 179 Taiwan-related videos by a foreign creator, analyzed with corpus-assisted discourse analysis and mixed-effects regression.</span></span></li>
+      <li><span class="date">2026–</span><span><span class="t">Personae and sensory evaluation in Taiwanese coffee discourse</span><span class="where">A corpus of Taiwanese specialty-coffee YouTube channels: speech transcripts and viewer comments.</span></span></li>
+    </ul>
   </section>
 
-  <section id="presentations">
-    <h2>Conference Presentations</h2>
-
-    <div class="entry">
-      <div class="when">Jun 27 – Jul 2, 2027</div>
-      <div>
-        <p class="title">Hot &amp; Big: zhèng 正 ‘hot’ and the enregisterment of evaluation in reactions on a Taiwanese bulletin board<span class="badge">Accepted</span></p>
-        <p class="meta">20th International Pragmatics Conference (IPrA 2027), University of Helsinki, Finland</p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Oct 31, 2026</div>
-      <div>
-        <p class="title">The ABC Voice: Neoliberal Self-Styling and the White Listening Subject in Taiwan</p>
-        <p class="meta">The Tenth International Conference on English Teaching, Feng Chia University, Taichung, Taiwan</p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Aug 10–11, 2026</div>
-      <div>
-        <p class="title">Personae Through Sensory Evaluation in Taiwanese Coffee Discourse</p>
-        <p class="meta">SICOL 2026 (peer-reviewed), Sungshin Women's University, Seoul, South Korea</p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Nov 14, 2020</div>
-      <div>
-        <p class="title">On Children's Acquisition of Degree Adverbs in Mandarin Chinese: chāo, hěn, mán</p>
-        <p class="meta">21st National Conference on Linguistics (NCL), National Sun Yat-sen University, Kaohsiung, Taiwan</p>
-      </div>
-    </div>
+  <section>
+    <h2>Presentations</h2>
+    <ul class="plain">
+      <li><span class="date">2027</span><span><span class="t">Hot &amp; Big: zhèng 正 ‘hot’ and the enregisterment of evaluation in reactions on a Taiwanese bulletin board</span><span class="tag">accepted</span><span class="where">20th International Pragmatics Conference (IPrA), University of Helsinki</span></span></li>
+      <li><span class="date">2026</span><span><span class="t">The ABC Voice: Neoliberal Self-Styling and the White Listening Subject in Taiwan</span><span class="where">Tenth International Conference on English Teaching, Feng Chia University</span></span></li>
+      <li><span class="date">2026</span><span><span class="t">Personae Through Sensory Evaluation in Taiwanese Coffee Discourse</span><span class="where">SICOL 2026, Sungshin Women's University, Seoul</span></span></li>
+      <li><span class="date">2020</span><span><span class="t">On Children's Acquisition of Degree Adverbs in Mandarin Chinese: chāo, hěn, mán</span><span class="where">21st National Conference on Linguistics, National Sun Yat-sen University</span></span></li>
+    </ul>
   </section>
 
-  <section id="teaching">
+  <section>
     <h2>Teaching</h2>
-
-    <div class="entry">
-      <div class="when">Feb 2025 – present</div>
-      <div>
-        <p class="title upright">Adjunct Instructor, Language Center</p>
-        <p class="meta">National Taiwan University of Science and Technology (NTUST)<br>
-        <i>World Englishes and Cultures</i> · <i>Intercultural Communication</i></p>
-        <ul>
-          <li>Sections of about 40 students, working toward CEFR B2 English proficiency</li>
-          <li>Designs course materials, authentic assessments, and communicative learning activities</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Sep 2023 – present</div>
-      <div>
-        <p class="title upright">Adjunct Instructor, Center for Bilingual Education</p>
-        <p class="meta">National Taiwan University (NTU)<br>
-        <i>Freshman English: EMI Preparatory Program</i></p>
-        <ul>
-          <li>Student evaluations averaged <b>4.77 / 5.00</b> across 12 sections and 179 respondents (fall 2023 – fall 2025)</li>
-          <li>Official rater for the BEST Test of English Proficiency (BESTEP), Ministry of Education, Taiwan</li>
-        </ul>
-      </div>
-    </div>
+    <ul class="plain">
+      <li><span class="date">2025–</span><span>Adjunct Instructor, Language Center, National Taiwan University of Science and Technology<span class="where"><i>World Englishes and Cultures</i>; <i>Intercultural Communication</i>; <i>Leisure English</i></span></span></li>
+      <li><span class="date">2023–</span><span>Adjunct Instructor, Center for Bilingual Education, National Taiwan University<span class="where"><i>Freshman English: EMI Preparatory Program</i>. Student evaluations averaged 4.77 / 5.00 across 12 sections. Official rater for BESTEP, Ministry of Education.</span></span></li>
+    </ul>
   </section>
 
-  <section id="education">
+  <section>
     <h2>Education</h2>
-
-    <div class="entry">
-      <div class="when">2025 – present</div>
-      <div>
-        <p class="title upright">PhD in Linguistics (in progress)</p>
-        <p class="meta">Department of English, National Taiwan Normal University · Advisor: Dr. Hsi-Yao Su<br>
-        NSTC Graduate Research Fellowship (National Science and Technology Council, Taiwan; three years)</p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">2019 – 2023</div>
-      <div>
-        <p class="title upright">MA in Linguistics</p>
-        <p class="meta">Department of English, National Taiwan Normal University · Advisor: Dr. Hsi-Yao Su<br>
-        Thesis: <i>The Strategies of Humor in Captions in Street Interview Videos on YouTube</i></p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">2017 – 2019</div>
-      <div>
-        <p class="title upright">BA in Linguistics</p>
-        <p class="meta">Department of Foreign Languages and Applied Linguistics, National Taipei University</p>
-      </div>
-    </div>
+    <ul class="plain">
+      <li><span class="date">2025–</span><span>PhD in Linguistics (in progress), National Taiwan Normal University</span></li>
+      <li><span class="date">2023</span><span>MA in Linguistics, National Taiwan Normal University<span class="where">Thesis: <i>The Strategies of Humor in Captions in Street Interview Videos on YouTube</i></span></span></li>
+      <li><span class="date">2019</span><span>BA in Linguistics, National Taipei University</span></li>
+    </ul>
   </section>
 
-  <section id="more">
-    <h2>Certificates &amp; Languages</h2>
-    <div class="two-col">
-      <div class="panel">
-        <h3>Certificates</h3>
-        <ul>
-          <li>Oxford EMI Certificate for University Lecturers (2025)</li>
-          <li>IELTS Academic, Overall Band 8.0 (2025)</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Languages</h3>
-        <ul>
-          <li>Taiwanese Mandarin (native)</li>
-          <li>English (near-native)</li>
-          <li>Taiwanese Southern Min</li>
-          <li>French (intermediate) · Korean (beginner)</li>
-        </ul>
-      </div>
-    </div>
+  <section>
+    <h2>Certificates</h2>
+    <ul class="plain">
+      <li><span class="date">2025</span><span>Oxford EMI Certificate for University Lecturers</span></li>
+      <li><span class="date">2025</span><span>IELTS Academic, Overall Band 8.0</span></li>
+    </ul>
   </section>
 
 </main>
-
-<footer id="contact">
-  <div class="wrap">
-    <span>Richard Huang 黃子岳 · Taipei, Taiwan · <a href="mailto:richard.ziyue.h@gmail.com">richard.ziyue.h@gmail.com</a></span>
-    <span>Updated December 2026</span>
-  </div>
-</footer>
-
+<footer>Richard Huang · Taipei, Taiwan · Updated December 2026</footer>
 </body>
 </html>
