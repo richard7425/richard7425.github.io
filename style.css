@@ -162,3 +162,4 @@ footer{max-width:1040px;margin:40px auto 0;padding:28px 32px 48px;border-top:1px
 .prose code{font-family:ui-monospace,Menlo,monospace;font-size:.8em;background:var(--wash);padding:1px 5px}
 .feed .note{font-style:italic;color:var(--soft)}
 .feed .all{margin-top:8px;font-size:17px;letter-spacing:.06em}
+.write-link{margin:0 0 8px;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
